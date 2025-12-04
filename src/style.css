@@ -1,0 +1,103 @@
+:root {
+  background-color: BurlyWood;
+}
+#root {
+  background-color: BurlyWood;
+  font-family: serif;
+}
+.custom-title {
+  margin-bottom: 0.5rem !important;
+  font-size: calc(1.375rem + 2vw) !important;
+}
+.custom-title-large {
+  margin-bottom: 0.5rem !important;
+  font-size: calc(1.375rem + 4vw) !important;
+}
+.listbox-content {
+    border: solid;
+    border-width: 5px;
+}
+.listbox-item {
+    font-size: large;
+    font-weight: bold;
+}
+.hogwarts {
+    color: white;
+    background-color: purple;
+    border: solid;
+    border-color: white;
+
+    &[data-state='checked'] {
+    background-color: white !important;
+    color: purple !important;
+  }
+    &[aria-disabled='true'] {
+    background-color: rgb(102, 70, 102) !important;
+    color: rgb(133, 133, 133) !important;
+    border-color: rgb(102, 70, 102) !important;
+  }
+}
+.gryffindor {
+    color: gold;
+    background-color: darkred;
+    border: solid;
+    border-color: gold;
+
+    &[data-state='checked'] {
+    background-color: gold !important;
+    color: darkred !important;
+  }
+    &[aria-disabled='true'] {
+    background-color: rgb(184, 125, 125) !important;
+    color: rgb(134, 126, 81) !important;
+    border-color: rgb(184, 125, 125) !important;
+  }
+}
+.ravenclaw {
+    color: saddlebrown;
+    background-color: dodgerblue;
+    border: solid;
+    border-color: saddlebrown;
+
+    &[data-state='checked'] {
+    background-color: saddlebrown !important;
+    color: dodgerblue !important;
+  }
+    &[aria-disabled='true'] {
+    background-color: rgb(153, 181, 209) !important;
+    color: rgb(165, 134, 112) !important;
+    border-color: rgb(153, 181, 209) !important;
+  }
+}
+.hufflepuff {
+    color: black;
+    background-color: yellow;
+    border: solid;
+    border-color: black;
+
+    &[data-state='checked'] {
+    background-color: black !important;
+    color: yellow !important;
+  }
+    &[aria-disabled='true'] {
+    background-color: rgb(212, 212, 151) !important;
+    color: rgb(83, 83, 83) !important;
+    border-color: rgb(212, 212, 151) !important;
+  }
+}
+.slytherin {
+    color: silver;
+    background-color: green;
+    border: solid;
+    border-color: silver;
+
+    &[data-state='checked'] {
+    background-color: silver !important;
+    color: green !important;
+  }
+    &[aria-disabled='true'] {
+    background-color: rgb(112, 155, 112) !important;
+    color: rgb(112, 112, 112) !important;
+    border-color: rgb(112, 155, 112) !important;
+  }
+}
